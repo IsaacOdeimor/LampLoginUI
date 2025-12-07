@@ -1,0 +1,7 @@
+{
+  "name": "LumiLogin",
+  "description": "A cute, interactive login page where you converse with a smart lamp to light up the room.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
